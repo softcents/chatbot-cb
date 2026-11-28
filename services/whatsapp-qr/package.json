@@ -1,0 +1,18 @@
+{
+  "name": "whatsapp-qr-service",
+  "version": "1.0.0",
+  "description": "WhatsApp QR Code Node.js Service for SoftCents",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.19",
+    "axios": "^1.7.9",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "pino": "^9.6.0",
+    "qrcode": "^1.5.4"
+  }
+}
